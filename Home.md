@@ -4,6 +4,6 @@ Node-RED flow to monitor the serial port NMEA output of a GNSS receiver and show
 
 ![Capture](https://user-images.githubusercontent.com/100238155/155561156-845db736-00ca-4353-84b5-1fdfcc8a3d31.JPG)
 
-![image](https://user-images.githubusercontent.com/100238155/155561317-cf22a885-c054-4b9e-b03e-48e4a5980527.png)
+![Capture](https://user-images.githubusercontent.com/100238155/200619401-645d8ead-c7c6-412c-9563-b36cc768a659.JPG)
 
 
